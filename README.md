@@ -3,7 +3,7 @@ My first repository
 ## Overview
 *Daily life of highschool boys* is an Anime series writen and illustrated by *Yasunobu Yumauchi*
 The story revolves around the friends' interactions and the challenges they face as they 
-navigate their coming ofage experiences.
+navigate their coming of age experiences.
 
 ### Main character
 -**Tadakuni**
